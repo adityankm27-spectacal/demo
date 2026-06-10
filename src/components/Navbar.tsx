@@ -59,6 +59,12 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <Link
+            href="/account"
+            className="hidden items-center gap-2 rounded-full px-3 py-2 text-sm font-medium text-brand-800 transition-colors hover:bg-brand-50 lg:inline-flex"
+          >
+            Sign in
+          </Link>
           <a
             href={site.phoneHref}
             className="hidden items-center gap-2 rounded-full px-3 py-2 text-sm font-medium text-brand-800 transition-colors hover:bg-brand-50 sm:inline-flex"
@@ -120,6 +126,15 @@ export function Navbar() {
                   </a>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/account"
+                  onClick={() => setOpen(false)}
+                  className="block rounded-xl px-4 py-3 text-base font-medium text-ink-soft transition-colors hover:bg-brand-50 hover:text-brand-800"
+                >
+                  Sign in
+                </Link>
+              </li>
             </ul>
           </motion.div>
         )}
