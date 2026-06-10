@@ -1,3 +1,5 @@
+"use client";
+
 import { site } from "@/lib/site";
 import { PhoneIcon, WhatsAppIcon, CalendarIcon } from "./Icons";
 
@@ -24,13 +26,14 @@ export function MobileBar() {
           <WhatsAppIcon className="h-5 w-5" />
           WhatsApp
         </a>
-        <a
-          href="#book"
-          className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl bg-accent-600 text-xs font-medium text-white transition-colors active:bg-accent-700"
+        <button
+          type="button"
+          onClick={() => window.dispatchEvent(new CustomEvent("hero-jump", { detail: "book" }))}
+          className="flex min-h-12 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-xl bg-accent-600 text-xs font-medium text-white transition-colors active:bg-accent-700"
         >
           <CalendarIcon className="h-5 w-5" />
           Book
-        </a>
+        </button>
       </div>
     </div>
   );

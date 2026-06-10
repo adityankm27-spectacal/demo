@@ -66,13 +66,14 @@ export function Services() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href="#book"
-                  className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 transition-colors hover:text-brand-900"
+                <button
+                  type="button"
+                  onClick={() => window.dispatchEvent(new CustomEvent("hero-jump", { detail: "book" }))}
+                  className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-sm font-semibold text-brand-700 transition-colors hover:text-brand-900"
                 >
                   Book this treatment
                   <ArrowIcon className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-                </a>
+                </button>
               </motion.li>
             );
           })}

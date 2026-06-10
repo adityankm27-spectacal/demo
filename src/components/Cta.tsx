@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/lib/site";
@@ -53,12 +55,21 @@ export function CtaLink({
 
 /** The three primary actions, used in hero, contact and the mobile bar. */
 export function ContactActions({ size = "md" }: { size?: keyof typeof sizes }) {
+  function scrollToBook(e: React.MouseEvent) {
+    e.preventDefault();
+    window.dispatchEvent(new CustomEvent("hero-jump", { detail: "book" }));
+  }
+
   return (
     <div className="flex flex-wrap items-center gap-3">
-      <CtaLink href="#book" variant="solid" size={size}>
+      <button
+        type="button"
+        onClick={scrollToBook}
+        className={`group inline-flex min-h-11 items-center justify-center gap-2 rounded-full font-medium transition-colors duration-200 cursor-pointer ${sizes[size]} ${variants.solid}`}
+      >
         <CalendarIcon className="h-5 w-5" />
         Book appointment
-      </CtaLink>
+      </button>
       <CtaLink href={site.phoneHref} variant="outline" size={size} aria-label="Call the clinic">
         <PhoneIcon className="h-5 w-5" />
         Call now

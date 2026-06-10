@@ -187,6 +187,13 @@ export function Contact() {
                     <PhoneIcon className="h-5 w-5" />
                     {site.phoneDisplay}
                   </CtaLink>
+                  <button
+                    type="button"
+                    onClick={() => { setSubmitted(false); setSelectedTime(""); setError(null); }}
+                    className="mt-3 text-sm text-ink-soft underline-offset-4 hover:underline cursor-pointer"
+                  >
+                    Book another appointment
+                  </button>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4" noValidate>

@@ -139,6 +139,53 @@ export async function notifyNewBooking(b: BookingDetails): Promise<void> {
   await Promise.allSettled(tasks);
 }
 
+/**
+ * Notify patient when admin changes appointment status.
+ * Only fires for confirmed and cancelled — pending/completed are silent.
+ */
+export async function notifyStatusUpdate(b: BookingDetails & { status: string }): Promise<void> {
+  const when = `${prettyDate(b.slotDate)} at ${formatSlotLabel(b.slotTime)}`;
+  const firstName = b.name.split(" ")[0];
+
+  let whatsappMsg: string | null = null;
+  let emailSubject: string | null = null;
+  let emailHtml: string | null = null;
+
+  if (b.status === "confirmed") {
+    whatsappMsg =
+      `✅ Hi ${firstName}, your appointment at ${site.name} is *confirmed*!\n\n` +
+      `📅 ${when}\n💆 ${b.service}\n\n` +
+      `We look forward to seeing you. For any changes call ${site.phoneDisplay}.`;
+    emailSubject = `Appointment confirmed — ${site.name}`;
+    emailHtml = `
+      <h2>Your appointment is confirmed, ${escapeHtml(firstName)}!</h2>
+      <table cellpadding="6" style="border-collapse:collapse">
+        <tr><td><strong>When</strong></td><td>${when}</td></tr>
+        <tr><td><strong>Service</strong></td><td>${escapeHtml(b.service)}</td></tr>
+      </table>
+      <p>We look forward to seeing you at ${escapeHtml(site.address)}.</p>
+      <p>Need to reschedule? Call ${escapeHtml(site.phoneDisplay)}.</p>
+    `;
+  } else if (b.status === "cancelled") {
+    whatsappMsg =
+      `Hi ${firstName}, your appointment at ${site.name} for *${b.service}* on ${when} has been *cancelled*.\n\n` +
+      `To rebook please call ${site.phoneDisplay}.`;
+    emailSubject = `Appointment cancelled — ${site.name}`;
+    emailHtml = `
+      <h2>Your appointment has been cancelled</h2>
+      <p>Hi ${escapeHtml(firstName)}, your appointment for <strong>${escapeHtml(b.service)}</strong> on ${when} has been cancelled.</p>
+      <p>To rebook, call us at ${escapeHtml(site.phoneDisplay)} or visit our website.</p>
+    `;
+  } else {
+    return; // pending / completed — no patient notification
+  }
+
+  const tasks: Promise<void>[] = [];
+  if (b.phone && whatsappMsg) tasks.push(sendWhatsApp(toWhatsApp(b.phone), whatsappMsg));
+  if (b.email && emailSubject && emailHtml) tasks.push(sendEmail(b.email, emailSubject, emailHtml));
+  await Promise.allSettled(tasks);
+}
+
 /** Normalise a phone number to Twilio's `whatsapp:+E164` form (best effort). */
 function toWhatsApp(phone: string): string {
   const trimmed = phone.trim();

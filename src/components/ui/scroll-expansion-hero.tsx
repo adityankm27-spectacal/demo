@@ -106,6 +106,23 @@ const ScrollExpandMedia = ({
     return () => window.removeEventListener('resize', check);
   }, []);
 
+  // Allow CTAs (navbar / hero "Book") to skip the scroll animation and jump
+  // straight to a section. Completing the expansion first releases the scroll
+  // lock so the subsequent scrollIntoView isn't snapped back to the top.
+  useEffect(() => {
+    const onJump = (e: Event) => {
+      const targetId = (e as CustomEvent<string>).detail;
+      setScrollProgress(1);
+      setMediaFullyExpanded(true);
+      setShowContent(true);
+      requestAnimationFrame(() => {
+        document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth' });
+      });
+    };
+    window.addEventListener('hero-jump', onJump as EventListener);
+    return () => window.removeEventListener('hero-jump', onJump as EventListener);
+  }, []);
+
   const mediaWidth      = 300 + scrollProgress * (isMobileState ? 650 : 1250);
   const mediaHeight     = 400 + scrollProgress * (isMobileState ? 200 : 400);
   const textTranslateX  = scrollProgress * (isMobileState ? 180 : 150);
