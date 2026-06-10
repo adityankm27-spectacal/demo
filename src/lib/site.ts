@@ -2,10 +2,10 @@
 export const site = {
   name: "Nerul Smile Studio",
   tagline: "Advanced & Gentle Dentistry",
-  phoneDisplay: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
+  phoneDisplay: "+91 70215 34024",
+  phoneHref: "tel:+917021534024",
   whatsappHref:
-    "https://wa.me/919876543210?text=Hi%20Nerul%20Smile%20Studio%2C%20I%27d%20like%20to%20book%20an%20appointment.",
+    "https://wa.me/917021534024?text=Hi%20Nerul%20Smile%20Studio%2C%20I%27d%20like%20to%20book%20an%20appointment.",
   email: "care@nerulsmilestudio.in",
   emailHref: "mailto:care@nerulsmilestudio.in",
   address: "Shop 7, Palm Beach Road, Sector 19, Nerul (E), Navi Mumbai 400706",
