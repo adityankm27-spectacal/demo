@@ -28,31 +28,31 @@ import {
 
 /* ── Aurora blobs ─────────────────────────────────────────── */
 const BLOBS = [
-  { c: "rgba(8,145,178,0.30)",  s: 720, blur: 120, l: "6%",  t: "2%",  mx: [0, 32, -22, 16, 0],  my: [0, -26, 38, -12, 0], dur: 26 },
-  { c: "rgba(5,150,105,0.24)",  s: 620, blur: 110, l: "74%", t: "6%",  mx: [0, -24, 28, -16, 0], my: [0, 32, -22, 16, 0],  dur: 31 },
-  { c: "rgba(34,211,238,0.22)", s: 520, blur: 100, l: "44%", t: "55%", mx: [0, 18, -32, 22, 0],  my: [0, -16, 28, -22, 0], dur: 23 },
-  { c: "rgba(14,116,144,0.20)", s: 580, blur: 130, l: "16%", t: "72%", mx: [0, -28, 16, -10, 0], my: [0, 22, -34, 12, 0],  dur: 38 },
-  { c: "rgba(16,185,129,0.18)", s: 440, blur: 90,  l: "82%", t: "68%", mx: [0, 22, -12, 26, 0],  my: [0, -22, 12, -26, 0], dur: 28 },
+  { c: "rgba(196,162,101,0.18)", s: 720, blur: 120, l: "6%",  t: "2%",  mx: [0, 32, -22, 16, 0],  my: [0, -26, 38, -12, 0], dur: 26 },
+  { c: "rgba(47,138,141,0.14)",  s: 620, blur: 110, l: "74%", t: "6%",  mx: [0, -24, 28, -16, 0], my: [0, 32, -22, 16, 0],  dur: 31 },
+  { c: "rgba(196,162,101,0.12)", s: 520, blur: 100, l: "44%", t: "55%", mx: [0, 18, -32, 22, 0],  my: [0, -16, 28, -22, 0], dur: 23 },
+  { c: "rgba(78,165,168,0.12)",  s: 580, blur: 130, l: "16%", t: "72%", mx: [0, -28, 16, -10, 0], my: [0, 22, -34, 12, 0],  dur: 38 },
+  { c: "rgba(176,141,82,0.10)",  s: 440, blur: 90,  l: "82%", t: "68%", mx: [0, 22, -12, 26, 0],  my: [0, -22, 12, -26, 0], dur: 28 },
 ];
 
 /* ── Floating particles (deterministic) ───────────────────── */
 const PARTICLES = [
-  { x: 8,  y: 16, s: 7,  c: "#0891b2", o: 0.40, dur: 9,  delay: 0   },
-  { x: 78, y: 11, s: 9,  c: "#06b6d4", o: 0.34, dur: 13, delay: 1.5 },
-  { x: 22, y: 64, s: 6,  c: "#059669", o: 0.36, dur: 10, delay: 3   },
-  { x: 60, y: 74, s: 8,  c: "#0891b2", o: 0.32, dur: 14, delay: 0.7 },
-  { x: 90, y: 40, s: 6,  c: "#06b6d4", o: 0.38, dur: 8,  delay: 2   },
-  { x: 38, y: 87, s: 10, c: "#22d3ee", o: 0.28, dur: 17, delay: 4   },
-  { x: 54, y: 28, s: 5,  c: "#0891b2", o: 0.42, dur: 7,  delay: 1   },
-  { x: 15, y: 48, s: 7,  c: "#06b6d4", o: 0.34, dur: 12, delay: 3.5 },
-  { x: 70, y: 56, s: 6,  c: "#059669", o: 0.38, dur: 9,  delay: 0.5 },
-  { x: 45, y: 9,  s: 8,  c: "#0891b2", o: 0.32, dur: 15, delay: 2.5 },
-  { x: 85, y: 80, s: 5,  c: "#06b6d4", o: 0.36, dur: 11, delay: 1.2 },
-  { x: 30, y: 36, s: 7,  c: "#22d3ee", o: 0.30, dur: 16, delay: 4.5 },
-  { x: 64, y: 90, s: 6,  c: "#0891b2", o: 0.34, dur: 10, delay: 0.3 },
-  { x: 6,  y: 82, s: 8,  c: "#059669", o: 0.30, dur: 18, delay: 2.8 },
-  { x: 95, y: 22, s: 5,  c: "#06b6d4", o: 0.40, dur: 8,  delay: 3.2 },
-  { x: 48, y: 52, s: 6,  c: "#0891b2", o: 0.32, dur: 13, delay: 1.8 },
+  { x: 8,  y: 16, s: 7,  c: "#c4a265", o: 0.28, dur: 9,  delay: 0   },
+  { x: 78, y: 11, s: 9,  c: "#2f8a8d", o: 0.22, dur: 13, delay: 1.5 },
+  { x: 22, y: 64, s: 6,  c: "#b08d52", o: 0.26, dur: 10, delay: 3   },
+  { x: 60, y: 74, s: 8,  c: "#4ea5a8", o: 0.20, dur: 14, delay: 0.7 },
+  { x: 90, y: 40, s: 6,  c: "#c4a265", o: 0.24, dur: 8,  delay: 2   },
+  { x: 38, y: 87, s: 10, c: "#2f8a8d", o: 0.18, dur: 17, delay: 4   },
+  { x: 54, y: 28, s: 5,  c: "#c4a265", o: 0.28, dur: 7,  delay: 1   },
+  { x: 15, y: 48, s: 7,  c: "#b08d52", o: 0.22, dur: 12, delay: 3.5 },
+  { x: 70, y: 56, s: 6,  c: "#4ea5a8", o: 0.24, dur: 9,  delay: 0.5 },
+  { x: 45, y: 9,  s: 8,  c: "#c4a265", o: 0.20, dur: 15, delay: 2.5 },
+  { x: 85, y: 80, s: 5,  c: "#2f8a8d", o: 0.22, dur: 11, delay: 1.2 },
+  { x: 30, y: 36, s: 7,  c: "#c4a265", o: 0.18, dur: 16, delay: 4.5 },
+  { x: 64, y: 90, s: 6,  c: "#b08d52", o: 0.22, dur: 10, delay: 0.3 },
+  { x: 6,  y: 82, s: 8,  c: "#4ea5a8", o: 0.18, dur: 18, delay: 2.8 },
+  { x: 95, y: 22, s: 5,  c: "#c4a265", o: 0.26, dur: 8,  delay: 3.2 },
+  { x: 48, y: 52, s: 6,  c: "#2f8a8d", o: 0.20, dur: 13, delay: 1.8 },
 ];
 
 /* ── Topographic contour line sets (the screenshot's signature) ─
@@ -99,7 +99,7 @@ export function AnimatedBackground() {
       <div
         aria-hidden
         className="pointer-events-none fixed inset-0 -z-10"
-        style={{ background: "linear-gradient(160deg,#ecfeff 0%,#f0fdfa 40%,#f3fdff 70%,#ecfdf5 100%)" }}
+        style={{ background: "linear-gradient(160deg,#fdfaf6 0%,#f7f1e8 40%,#fdfaf6 70%,#f2ede4 100%)" }}
       />
     );
   }
@@ -110,7 +110,7 @@ export function AnimatedBackground() {
       {/* 1 ── Base gradient ─────────────────────────────────── */}
       <div
         className="absolute inset-0"
-        style={{ background: "linear-gradient(160deg,#ecfeff 0%,#f0fdfa 35%,#f3fdff 65%,#ecfdf5 100%)" }}
+        style={{ background: "linear-gradient(160deg,#fdfaf6 0%,#f7f1e8 35%,#fdfaf6 65%,#f2ede4 100%)" }}
       />
 
       {/* 2 ── Aurora blobs (parallax A) ─────────────────────── */}
@@ -146,9 +146,9 @@ export function AnimatedBackground() {
         >
           <defs>
             <linearGradient id="abContourR" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%"   stopColor="#06b6d4" stopOpacity="0" />
-              <stop offset="40%"  stopColor="#0891b2" stopOpacity="0.5" />
-              <stop offset="100%" stopColor="#22d3ee" stopOpacity="0.7" />
+              <stop offset="0%"   stopColor="#c4a265" stopOpacity="0" />
+              <stop offset="40%"  stopColor="#b08d52" stopOpacity="0.4" />
+              <stop offset="100%" stopColor="#2f8a8d" stopOpacity="0.5" />
             </linearGradient>
           </defs>
           {CONTOURS.map((d, i) => (
@@ -175,9 +175,9 @@ export function AnimatedBackground() {
         >
           <defs>
             <linearGradient id="abContourL" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%"   stopColor="#10b981" stopOpacity="0" />
-              <stop offset="50%"  stopColor="#14b8a6" stopOpacity="0.4" />
-              <stop offset="100%" stopColor="#06b6d4" stopOpacity="0.6" />
+              <stop offset="0%"   stopColor="#c4a265" stopOpacity="0" />
+              <stop offset="50%"  stopColor="#4ea5a8" stopOpacity="0.3" />
+              <stop offset="100%" stopColor="#2f8a8d" stopOpacity="0.4" />
             </linearGradient>
           </defs>
           {CONTOURS.map((d, i) => (
@@ -197,9 +197,9 @@ export function AnimatedBackground() {
           transition={{ duration: 46, repeat: Infinity, ease: "easeInOut" }}
         >
           <path d="M0,30 C200,10 400,50 600,30 C800,10 1000,50 1200,30 C1300,20 1380,35 1440,30"
-            fill="none" stroke="#0891b2" strokeWidth="0.8" />
+            fill="none" stroke="#c4a265" strokeWidth="0.8" />
           <path d="M0,42 C180,22 380,62 580,42 C780,22 980,62 1180,42 C1320,28 1400,48 1440,42"
-            fill="none" stroke="#14b8a6" strokeWidth="0.6" />
+            fill="none" stroke="#4ea5a8" strokeWidth="0.6" />
         </motion.svg>
       </motion.div>
 
@@ -214,13 +214,13 @@ export function AnimatedBackground() {
       >
         <defs>
           <linearGradient id="abWaveA" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%"   stopColor="#0891b2" stopOpacity="0.14" />
-            <stop offset="50%"  stopColor="#14b8a6" stopOpacity="0.20" />
-            <stop offset="100%" stopColor="#0891b2" stopOpacity="0.14" />
+            <stop offset="0%"   stopColor="#c4a265" stopOpacity="0.10" />
+            <stop offset="50%"  stopColor="#4ea5a8" stopOpacity="0.14" />
+            <stop offset="100%" stopColor="#c4a265" stopOpacity="0.10" />
           </linearGradient>
         </defs>
         <path d={WAVE_A} fill="url(#abWaveA)" />
-        <path d={WAVE_A} fill="none" stroke="#0891b2" strokeWidth="1" strokeOpacity="0.18" />
+        <path d={WAVE_A} fill="none" stroke="#c4a265" strokeWidth="1" strokeOpacity="0.12" />
       </motion.svg>
 
       <motion.svg
@@ -233,13 +233,13 @@ export function AnimatedBackground() {
       >
         <defs>
           <linearGradient id="abWaveB" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%"   stopColor="#10b981" stopOpacity="0.12" />
-            <stop offset="50%"  stopColor="#06b6d4" stopOpacity="0.16" />
-            <stop offset="100%" stopColor="#10b981" stopOpacity="0.12" />
+            <stop offset="0%"   stopColor="#b08d52" stopOpacity="0.08" />
+            <stop offset="50%"  stopColor="#2f8a8d" stopOpacity="0.12" />
+            <stop offset="100%" stopColor="#b08d52" stopOpacity="0.08" />
           </linearGradient>
         </defs>
         <path d={WAVE_B} fill="url(#abWaveB)" />
-        <path d={WAVE_B} fill="none" stroke="#06b6d4" strokeWidth="0.9" strokeOpacity="0.15" />
+        <path d={WAVE_B} fill="none" stroke="#2f8a8d" strokeWidth="0.9" strokeOpacity="0.10" />
       </motion.svg>
 
       {/* 5 ── Floating particles (parallax C) ───────────────── */}
@@ -273,7 +273,7 @@ export function AnimatedBackground() {
         className="absolute left-0 right-0 top-0 h-px"
         style={{
           background:
-            "linear-gradient(90deg,transparent 0%,#0891b2 20%,#14b8a6 50%,#0891b2 80%,transparent 100%)",
+            "linear-gradient(90deg,transparent 0%,#c4a265 20%,#4ea5a8 50%,#c4a265 80%,transparent 100%)",
         }}
         animate={{ opacity: [0.06, 0.16, 0.06], scaleX: [0.5, 1, 0.5] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}

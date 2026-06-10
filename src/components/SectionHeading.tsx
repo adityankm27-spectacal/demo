@@ -14,12 +14,12 @@ export function SectionHeading({
   return (
     <div className={center ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
       <Reveal>
-        <span className="inline-block rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-700">
+        <span className="inline-block rounded-full border border-accent-600/20 bg-accent-500/8 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-600">
           {eyebrow}
         </span>
       </Reveal>
       <Reveal delay={0.05}>
-        <h2 className="mt-4 text-3xl font-bold text-brand-900 sm:text-4xl">
+        <h2 className="mt-4 font-heading text-3xl font-semibold text-brand-900 sm:text-4xl">
           {title}
         </h2>
       </Reveal>

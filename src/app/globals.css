@@ -1,33 +1,33 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand palette — calm cyan + health green, contrast-minded */
-  --color-brand-50: #ecfeff;
-  --color-brand-100: #cffafe;
-  --color-brand-200: #a5f3fc;
-  --color-brand-300: #67e8f9;
-  --color-brand-400: #22d3ee;
-  --color-brand-500: #06b6d4;
-  --color-brand-600: #0891b2;
-  --color-brand-700: #0e7490;
-  --color-brand-800: #155e75;
-  --color-brand-900: #164e63;
+  /* Brand palette — deep teal, warmed up */
+  --color-brand-50: #f0f9f9;
+  --color-brand-100: #d8eeee;
+  --color-brand-200: #b2dcdd;
+  --color-brand-300: #7ec3c5;
+  --color-brand-400: #4ea5a8;
+  --color-brand-500: #2f8a8d;
+  --color-brand-600: #246e71;
+  --color-brand-700: #1f5a5c;
+  --color-brand-800: #1a4849;
+  --color-brand-900: #143a3b;
 
-  --color-accent-400: #34d399;
-  --color-accent-500: #10b981;
-  --color-accent-600: #059669;
-  --color-accent-700: #047857;
+  --color-accent-400: #c4a265;
+  --color-accent-500: #b08d52;
+  --color-accent-600: #987840;
+  --color-accent-700: #7d6133;
 
-  --color-ink: #0c3a47;
-  --color-ink-soft: #3f6b78;
-  --color-surface: #ffffff;
-  --color-surface-tint: #f3fdff;
+  --color-ink: #1c1410;
+  --color-ink-soft: #5c4f47;
+  --color-surface: #fdfaf6;
+  --color-surface-tint: #f7f1e8;
 
-  --font-heading: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
-  --font-body: var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  --shadow-soft: 0 1px 2px rgba(8, 63, 79, 0.04), 0 10px 30px -12px rgba(8, 63, 79, 0.18);
-  --shadow-lift: 0 24px 60px -28px rgba(8, 63, 79, 0.45);
+  --shadow-soft: 0 1px 2px rgba(28, 20, 16, 0.04), 0 10px 30px -12px rgba(28, 20, 16, 0.12);
+  --shadow-lift: 0 24px 60px -28px rgba(28, 20, 16, 0.28);
 }
 
 html {
@@ -44,7 +44,8 @@ body {
 
 h1, h2, h3, h4, h5 {
   font-family: var(--font-heading);
-  letter-spacing: -0.02em;
+  letter-spacing: 0.01em;
+  font-weight: 600;
 }
 
 /* Accessible, always-visible focus ring */
@@ -57,9 +58,9 @@ h1, h2, h3, h4, h5 {
 /* Animated gradient mesh — uses background-image so bg-* color classes are preserved */
 .mesh {
   background-image:
-    radial-gradient(40rem 40rem at 12% -10%, rgba(34, 211, 238, 0.18), transparent 55%),
-    radial-gradient(36rem 36rem at 92% 8%, rgba(16, 185, 129, 0.12), transparent 55%),
-    radial-gradient(50rem 40rem at 50% 120%, rgba(8, 145, 178, 0.12), transparent 60%);
+    radial-gradient(40rem 40rem at 12% -10%, rgba(196, 162, 101, 0.10), transparent 55%),
+    radial-gradient(36rem 36rem at 92% 8%, rgba(78, 165, 168, 0.08), transparent 55%),
+    radial-gradient(50rem 40rem at 50% 120%, rgba(47, 138, 141, 0.07), transparent 60%);
 }
 
 /* Fine grain overlay for depth */

@@ -25,7 +25,7 @@ function HeroContent() {
       className="w-full"
       style={{
         background:
-          "linear-gradient(180deg, rgba(8,145,178,0.06) 0%, #f0fdff 8%, #f0fdff 100%)",
+          "linear-gradient(180deg, rgba(196,162,101,0.05) 0%, #fdfaf6 8%, #fdfaf6 100%)",
       }}
     >
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8 lg:pb-28 lg:pt-20">
@@ -43,11 +43,11 @@ function HeroContent() {
 
           <motion.h2
             variants={child}
-            className="mt-5 text-4xl font-bold leading-[1.05] text-brand-900 sm:text-5xl lg:text-6xl"
+            className="mt-5 font-heading text-4xl font-semibold leading-[1.1] tracking-wide text-brand-900 sm:text-5xl lg:text-6xl"
           >
             A healthier smile,
             <br />
-            <span className="bg-gradient-to-r from-brand-600 to-accent-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">
               gently delivered.
             </span>
           </motion.h2>
